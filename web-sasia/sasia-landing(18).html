@@ -1,0 +1,1973 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miguel Angel Sasia | Arquitecto de Transformación Organizacional</title>
+    <meta name="description" content="Transformación empresarial desde lo legal hasta lo humano. 25 años integrando Derecho Laboral, Comercial y Empresarial, Coaching Ejecutivo y PNL para empresas que buscan crecer, no solo sobrevivir.">
+    
+    <!-- Fuentes Premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --color-primary: #1a2332;
+            --color-secondary: #c9975b;
+            --color-accent: #8b7355;
+            --color-light: #f8f6f3;
+            --color-text: #2d3748;
+            --color-text-light: #5a6b7d;
+            --font-display: 'Cormorant Garamond', serif;
+            --font-body: 'Inter', sans-serif;
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--color-text);
+            line-height: 1.7;
+            background: var(--color-light);
+            overflow-x: hidden;
+        }
+        
+        /* Animaciones base */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .animate-in {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        .delay-1 { animation-delay: 0.1s; }
+        .delay-2 { animation-delay: 0.2s; }
+        .delay-3 { animation-delay: 0.3s; }
+        .delay-4 { animation-delay: 0.4s; }
+        .delay-5 { animation-delay: 0.5s; }
+        
+        /* Header/Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(26, 35, 50, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem 0;
+            transition: var(--transition);
+        }
+        
+        header.scrolled {
+            padding: 1rem 0;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+        
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--color-light);
+            text-decoration: none;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+        
+        .logo span {
+            color: var(--color-secondary);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 3rem;
+        }
+        
+        nav a {
+            color: var(--color-light);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 400;
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        nav a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--color-secondary);
+            transition: var(--transition);
+        }
+        
+        nav a:hover:after {
+            width: 100%;
+        }
+        
+        .cta-nav {
+            background: var(--color-secondary);
+            padding: 0.7rem 1.8rem;
+            border-radius: 4px;
+            color: var(--color-primary) !important;
+            font-weight: 500;
+        }
+        
+        .cta-nav:after {
+            display: none;
+        }
+        
+        .cta-nav:hover {
+            background: #d4a868;
+            transform: translateY(-2px);
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--color-primary) 0%, #2d3e50 100%);
+            position: relative;
+            overflow: hidden;
+            padding-top: 80px;
+        }
+        
+        .hero:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(201, 151, 91, 0.1) 100%);
+            pointer-events: none;
+        }
+        
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 3rem;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-text h1 {
+            font-family: var(--font-display);
+            font-size: 4.5rem;
+            font-weight: 300;
+            color: var(--color-light);
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeInUp 1s ease-out 0.2s forwards;
+        }
+        
+        .hero-text h1 strong {
+            font-weight: 700;
+            color: var(--color-secondary);
+            display: block;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.4rem;
+            color: rgba(248, 246, 243, 0.9);
+            margin-bottom: 2rem;
+            font-weight: 300;
+            line-height: 1.6;
+            opacity: 0;
+            animation: fadeInUp 1s ease-out 0.4s forwards;
+        }
+        
+        .hero-description {
+            font-size: 1.05rem;
+            color: rgba(248, 246, 243, 0.8);
+            margin-bottom: 3rem;
+            line-height: 1.8;
+            opacity: 0;
+            animation: fadeInUp 1s ease-out 0.6s forwards;
+        }
+        
+        .hero-cta {
+            display: flex;
+            gap: 1.5rem;
+            opacity: 0;
+            animation: fadeInUp 1s ease-out 0.8s forwards;
+        }
+        
+        .btn {
+            padding: 1rem 2.5rem;
+            font-size: 1rem;
+            font-weight: 500;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-block;
+            font-family: var(--font-body);
+        }
+        
+        .btn-primary {
+            background: var(--color-secondary);
+            color: var(--color-primary);
+        }
+        
+        .btn-primary:hover {
+            background: #d4a868;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(201, 151, 91, 0.3);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: var(--color-light);
+            border: 2px solid rgba(248, 246, 243, 0.3);
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(248, 246, 243, 0.1);
+            border-color: var(--color-light);
+        }
+        
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            opacity: 0;
+            animation: fadeIn 1s ease-out 1s forwards;
+        }
+        
+        .stat {
+            text-align: center;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .stat-number {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            font-weight: 600;
+            color: var(--color-secondary);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: rgba(248, 246, 243, 0.8);
+            font-weight: 300;
+        }
+        
+        /* Section Base */
+        section {
+            padding: 7rem 3rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+        
+        .section-tag {
+            font-size: 0.9rem;
+            color: var(--color-secondary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        
+        .section-title {
+            font-family: var(--font-display);
+            font-size: 3.5rem;
+            font-weight: 300;
+            color: var(--color-primary);
+            margin-bottom: 1.5rem;
+        }
+        
+        .section-title strong {
+            font-weight: 700;
+        }
+        
+        .section-description {
+            font-size: 1.2rem;
+            color: var(--color-text-light);
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        
+        /* Propuesta de Valor */
+        .value-proposition {
+            background: white;
+        }
+        
+        .value-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+            margin-top: 4rem;
+        }
+        
+        .value-content h3 {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+        
+        .value-points {
+            list-style: none;
+        }
+        
+        .value-points li {
+            padding: 1.5rem 0;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            font-size: 1.1rem;
+            color: var(--color-text);
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+        
+        .value-points li:before {
+            content: '→';
+            color: var(--color-secondary);
+            font-size: 1.5rem;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+        
+        .value-visual {
+            background: linear-gradient(135deg, var(--color-primary) 0%, #2d3e50 100%);
+            padding: 4rem;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .value-visual:before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(201, 151, 91, 0.2) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        .transformation-cycle {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            position: relative;
+        }
+        
+        .cycle-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .cycle-number {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            color: var(--color-secondary);
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        
+        .cycle-title {
+            font-size: 1.1rem;
+            color: white;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        
+        .cycle-desc {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+        }
+        
+        /* Servicios Estratificados */
+        .services {
+            background: var(--color-light);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+        
+        .service-premium {
+            background: linear-gradient(135deg, var(--color-primary) 0%, #2d3e50 100%);
+            padding: 4rem;
+            border-radius: 12px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-premium:before {
+            content: 'PREMIUM';
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            font-size: 0.8rem;
+            color: var(--color-secondary);
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+        
+        .service-premium h3 {
+            font-family: var(--font-display);
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            color: white;
+        }
+        
+        .service-premium p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 2rem;
+        }
+        
+        .service-features {
+            list-style: none;
+            margin-bottom: 2.5rem;
+        }
+        
+        .service-features li {
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.9);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .service-features li:before {
+            content: '✓';
+            color: var(--color-secondary);
+            font-weight: 600;
+            font-size: 1.3rem;
+        }
+        
+        .service-accessible {
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            border: 2px solid var(--color-secondary);
+        }
+        
+        .service-accessible h3 {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--color-primary);
+            font-weight: 600;
+        }
+        
+        .service-accessible p {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: var(--color-text);
+            margin-bottom: 2rem;
+        }
+        
+        .service-accessible ul {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+        
+        .service-accessible ul li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            color: var(--color-text);
+        }
+        
+        .service-accessible ul li:before {
+            content: '→';
+            color: var(--color-secondary);
+            margin-right: 0.8rem;
+            font-weight: 600;
+        }
+        
+        /* Credibilidad */
+        .credibility {
+            background: white;
+        }
+        
+        .cred-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+        
+        .cred-card {
+            background: var(--color-light);
+            padding: 3rem 2rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .cred-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        .cred-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .cred-title {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        
+        .cred-desc {
+            color: var(--color-text-light);
+            line-height: 1.7;
+        }
+        
+        .certifications {
+            margin-top: 5rem;
+            background: var(--color-primary);
+            padding: 3rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+        
+        .certifications h4 {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            color: var(--color-secondary);
+            margin-bottom: 2rem;
+        }
+        
+        .cert-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+        
+        .cert-badge {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.9rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        /* Resultados */
+        .results {
+            background: var(--color-light);
+        }
+        
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+        
+        .result-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--color-secondary);
+            transition: var(--transition);
+        }
+        
+        .result-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        .result-type {
+            color: var(--color-secondary);
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+        }
+        
+        .result-title {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        
+        .result-desc {
+            color: var(--color-text-light);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        
+        .result-impact {
+            display: flex;
+            gap: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(0,0,0,0.1);
+        }
+        
+        .impact-metric {
+            flex: 1;
+        }
+        
+        .impact-value {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            color: var(--color-secondary);
+            font-weight: 700;
+            display: block;
+        }
+        
+        .impact-label {
+            font-size: 0.85rem;
+            color: var(--color-text-light);
+        }
+        
+        /* CTA Final */
+        .final-cta {
+            background: linear-gradient(135deg, var(--color-primary) 0%, #2d3e50 100%);
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .final-cta:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at top right, rgba(201, 151, 91, 0.2) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        .final-cta-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .final-cta h2 {
+            font-family: var(--font-display);
+            font-size: 3.5rem;
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        
+        .final-cta h2 strong {
+            font-weight: 700;
+            color: var(--color-secondary);
+        }
+        
+        .final-cta p {
+            font-size: 1.3rem;
+            margin-bottom: 3rem;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.7;
+        }
+        
+        .cta-options {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .cta-option {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            transition: var(--transition);
+        }
+        
+        .cta-option:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: var(--color-secondary);
+            transform: translateY(-5px);
+        }
+        
+        .cta-option h3 {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+        
+        .cta-option p {
+            font-size: 1rem;
+            margin-bottom: 2rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .cta-option .btn {
+            width: 100%;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--color-primary);
+            color: rgba(255, 255, 255, 0.8);
+            padding: 4rem 3rem 2rem;
+        }
+        
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 4rem;
+            padding-bottom: 3rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .footer-brand h3 {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-brand p {
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .footer-section h4 {
+            color: var(--color-secondary);
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--color-secondary);
+        }
+        
+        .contact-info {
+            list-style: none;
+        }
+        
+        .contact-info li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+        
+        /* Profile Section */
+        .profile-section {
+            background: white;
+            padding: 5rem 3rem;
+        }
+        
+        .profile-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 400px 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+        
+        .profile-image {
+            position: relative;
+        }
+        
+        .profile-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+        
+        .profile-text h3 {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .profile-text p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--color-text);
+            margin-bottom: 1.5rem;
+        }
+        
+        .profile-highlight {
+            background: var(--color-light);
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--color-secondary);
+            margin-top: 2rem;
+        }
+        
+        .profile-highlight p {
+            margin: 0;
+            font-style: italic;
+            color: var(--color-text-light);
+        }
+        
+        /* Client Logos Section */
+        .client-logos {
+            background: var(--color-light);
+            padding: 5rem 3rem;
+            text-align: center;
+        }
+        
+        .client-logos h3 {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            color: var(--color-primary);
+            margin-bottom: 3rem;
+            font-weight: 600;
+        }
+        
+        .logos-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            align-items: center;
+        }
+        
+        .logo-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .logo-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .logo-item img {
+            max-width: 100%;
+            max-height: 80px;
+            width: auto;
+            height: auto;
+            filter: grayscale(100%);
+            opacity: 0.6;
+            transition: var(--transition);
+        }
+        
+        .logo-item:hover img {
+            filter: grayscale(0%);
+            opacity: 1;
+        }
+        
+        .logo-placeholder {
+            color: var(--color-text-light);
+            font-size: 0.9rem;
+            text-align: center;
+        }
+        
+        /* Green WhatsApp Button */
+        .btn-whatsapp {
+            background: #25D366;
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-weight: 600;
+        }
+        
+        .btn-whatsapp:hover {
+            background: #20BA5A;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
+        }
+        
+        .btn-whatsapp:before {
+            content: '📱';
+            font-size: 1.2rem;
+        }
+        
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        /* Responsive Design - Tablet */
+        @media (max-width: 1024px) {
+            .hero-content,
+            .value-grid,
+            .services-grid,
+            .profile-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            
+            .hero-text h1 {
+                font-size: 3.5rem;
+                line-height: 1.2;
+            }
+            
+            .cred-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            nav ul {
+                display: none;
+            }
+            
+            .logos-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+        }
+        
+        /* Responsive Design - Mobile */
+        @media (max-width: 768px) {
+            /* General Spacing */
+            section {
+                padding: 3rem 1.5rem !important;
+            }
+            
+            nav {
+                padding: 0 1.5rem;
+            }
+            
+            /* Typography - Mobile Optimized */
+            .hero-text h1 {
+                font-size: 2rem !important;
+                line-height: 1.2;
+                margin-bottom: 1rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem !important;
+                line-height: 1.6;
+            }
+            
+            .hero-description {
+                font-size: 0.95rem !important;
+            }
+            
+            .section-title {
+                font-size: 2rem !important;
+                line-height: 1.2;
+            }
+            
+            .section-description {
+                font-size: 1rem !important;
+            }
+            
+            /* Hero Stats - Stack Vertically */
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+                padding: 2rem 1rem;
+            }
+            
+            .stat-number {
+                font-size: 2.5rem !important;
+            }
+            
+            .stat-label {
+                font-size: 0.85rem !important;
+            }
+            
+            /* Buttons - Full Width on Mobile */
+            .hero-cta {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .btn {
+                width: 100%;
+                text-align: center;
+                font-size: 1rem;
+                padding: 1rem 1.5rem;
+            }
+            
+            /* Profile Section */
+            .profile-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .profile-image img {
+                max-width: 250px;
+                margin: 0 auto;
+                display: block;
+            }
+            
+            .profile-text h3 {
+                font-size: 1.8rem !important;
+                text-align: center;
+            }
+            
+            .profile-text p {
+                font-size: 1rem !important;
+            }
+            
+            /* Value Proposition - Mobile */
+            .value-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .value-points li {
+                font-size: 0.95rem;
+                padding: 1rem;
+            }
+            
+            .transformation-cycle {
+                padding: 1.5rem;
+            }
+            
+            .cycle-item {
+                padding: 1.5rem 1rem;
+            }
+            
+            .cycle-number {
+                font-size: 2rem !important;
+            }
+            
+            .cycle-title {
+                font-size: 1.1rem !important;
+            }
+            
+            /* Services - Stack Cards */
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .service-premium,
+            .service-accessible {
+                padding: 2rem 1.5rem;
+            }
+            
+            .service-premium h3,
+            .service-accessible h3 {
+                font-size: 1.5rem !important;
+            }
+            
+            /* Credibility Cards */
+            .cred-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .cred-card {
+                padding: 2rem 1.5rem;
+            }
+            
+            .cred-icon {
+                font-size: 2.5rem !important;
+            }
+            
+            .cred-title {
+                font-size: 1.3rem !important;
+            }
+            
+            /* Results Grid */
+            .results-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .result-card {
+                padding: 2rem 1.5rem;
+            }
+            
+            .result-impact {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .impact-metric {
+                text-align: center;
+                width: 100%;
+            }
+            
+            .impact-value {
+                font-size: 2rem !important;
+            }
+            
+            /* Client Logos - 2 Columns on Mobile */
+            .logos-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+            
+            .logo-item {
+                height: 100px;
+                padding: 1rem;
+            }
+            
+            .logo-item img {
+                max-height: 60px;
+            }
+            
+            /* CTA Options */
+            .cta-options {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .cta-option {
+                padding: 2rem 1.5rem;
+            }
+            
+            .cta-option h3 {
+                font-size: 1.4rem !important;
+            }
+            
+            /* Footer */
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                text-align: center;
+            }
+            
+            .footer-brand h3 {
+                font-size: 1.5rem !important;
+            }
+            
+            .contact-info {
+                text-align: center;
+            }
+            
+            .contact-info li {
+                justify-content: center;
+            }
+            
+            /* Logo in Nav */
+            .logo img {
+                height: 40px;
+            }
+            
+            /* Background Images - Disable Parallax on Mobile */
+            .profile-section {
+                background-attachment: scroll !important;
+            }
+        }
+        
+        /* Responsive Design - Small Mobile (iPhone SE, etc) */
+        @media (max-width: 400px) {
+            .hero-text h1 {
+                font-size: 1.75rem !important;
+            }
+            
+            .section-title {
+                font-size: 1.75rem !important;
+            }
+            
+            section {
+                padding: 2.5rem 1rem !important;
+            }
+            
+            .btn {
+                font-size: 0.9rem;
+                padding: 0.9rem 1.2rem;
+            }
+            
+            .stat-number {
+                font-size: 2rem !important;
+            }
+            
+            .logos-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Touch-friendly improvements */
+        @media (hover: none) and (pointer: coarse) {
+            /* Increase tap targets for mobile */
+            .btn {
+                min-height: 48px;
+            }
+            
+            a {
+                min-height: 44px;
+                display: inline-flex;
+                align-items: center;
+            }
+            
+            /* Disable hover effects on touch devices */
+            .btn:hover,
+            .logo-item:hover {
+                transform: none;
+            }
+        }
+        
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <nav>
+            <a href="#" class="logo">
+                <img src="Foto GCC.jpg" alt="Estudio Sasia Logo">
+            </a>
+            <ul>
+                <li><a href="#proposito">Propósito</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#resultados">Resultados</a></li>
+                <li><a href="#contacto" class="cta-nav">Agendar Consulta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>
+                    Transformación Empresarial<br>
+                    <strong>Desde lo Legal hasta lo Humano</strong>
+                </h1>
+                <p class="hero-subtitle">
+                    La mayoría de las empresas pagan TRES VECES por el mismo problema: primero en tiempo perdido, luego en conflictos evitables, finalmente en juicios costosos. Yo elimino ese ciclo.
+                </p>
+                <p class="hero-description">
+                    25 años integrando <strong>Derecho Laboral, Comercial y Empresarial</strong>, Coaching Ejecutivo, PNL y Gestión de RRHH en un sistema único que transforma el costo legal en inversión estratégica. Más de 100 empresas ya dejaron de sangrar dinero en problemas prevenibles.
+                </p>
+                <div class="hero-cta">
+                    <a href="#contacto" class="btn btn-primary">Agenda tu Consulta Estratégica</a>
+                    <a href="#proposito" class="btn btn-secondary">Conocer Enfoque</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">25+</span>
+                    <span class="stat-label">Años de<br>Experiencia</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100+</span>
+                    <span class="stat-label">Empresas<br>Transformadas</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">$MM</span>
+                    <span class="stat-label">Ahorrados en<br>Litigios Evitados</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section class="profile-section" style="background: linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.78)), url('Oficina.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+        <div class="profile-content">
+            <div class="profile-image">
+                <img src="Foto Miguel Estudio.jpeg" alt="Dr. Miguel Angel Sasia">
+            </div>
+            <div class="profile-text">
+                <h3>Miguel Angel Sasia</h3>
+                <p>
+                    Con más de 25 años de trayectoria, he dedicado mi carrera profesional a integrar lo que tradicionalmente está separado: <strong>el rigor del Derecho Laboral, Comercial y Empresarial</strong> con la comprensión profunda del factor humano en las organizaciones.
+                </p>
+                <p>
+                    Mi especialización en Coaching Ejecutivo, PNL y Recursos Humanos no es un "agregado" a mi práctica legal, sino el corazón de mi enfoque: entiendo que los problemas legales son síntomas de desafíos organizacionales más profundos.
+                </p>
+                <p>
+                    Como Socio Fundador de <strong>Estudio Jurídico SASIA</strong> y CEO de <strong>GESTION.AR</strong>, acompaño a Emprendedores, Empresas PyMEs y Medianas en su camino de profesionalización, transformando culturas reactivas en organizaciones proactivas donde lo legal protege y las personas prosperan.
+                </p>
+                <div class="profile-highlight">
+                    <p>
+                        "La suerte es lo que sucede cuando la Preparación se encuentra con la Oportunidad." — Séneca
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Propuesta de Valor -->
+    <section id="proposito" class="value-proposition">
+        <div class="section-header">
+            <div class="section-tag">La Verdad Que Nadie Te Dice</div>
+            <h2 class="section-title">Cada día sin este sistema <strong>te cuesta dinero</strong></h2>
+            <p class="section-description">
+                Un solo juicio laboral mal gestionado puede costarte muchos Millones de pesos. Un empleado que renuncia por mal clima laboral te cuesta 6 meses de su salario en  busqueda de reemplazo, capacitación y formación. Un conflicto no resuelto drena el 30% de productividad de tu equipo. <strong>La pregunta no es si podés permitirte invertir en prevención. La pregunta es: ¿cuánto más podés permitirte perder sin ella?</strong>
+            </p>
+        </div>
+        
+        <div class="value-grid">
+            <div class="value-content">
+                <h3>El Costo Real de No Tener Un Sistema Integral</h3>
+                <ul class="value-points">
+                    <li>
+                        <span><strong>Decenas de Millones por juicio laboral</strong> que pudo evitarse con un despido correctamente gestionado (legalmente + humanamente)</span>
+                    </li>
+                    <li>
+                        <span><strong>Otros tantos millones en rotación anual</strong> porque tus líderes no saben comunicar, motivar ni retener talento</span>
+                    </li>
+                    <li>
+                        <span><strong>Entre un 25% y un 30% de productividad perdida</strong> en conflictos internos que un sistema de comunicación efectiva resolvería en días, no meses</span>
+                    </li>
+                    <li>
+                        <span><strong>Oportunidades de crecimiento rechazadas</strong> por miedo paralizante a contratar (sin saber que el riesgo se elimina con estructura, no con inacción)</span>
+                    </li>
+                    <li>
+                        <span><strong>Más Millones en multas, sanciones y demandas</strong> por desconocimiento de cambios normativos que un asesor preventivo anticipa</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="value-visual">
+                <div class="transformation-cycle">
+                    <div class="cycle-item">
+                        <div class="cycle-number">01</div>
+                        <div class="cycle-title">Diagnóstico ROI</div>
+                        <div class="cycle-desc">Cuantificamos cuánto estás perdiendo HOY</div>
+                    </div>
+                    <div class="cycle-item">
+                        <div class="cycle-number">02</div>
+                        <div class="cycle-title">Blindaje Legal Preventivo</div>
+                        <div class="cycle-desc">Eliminamos riesgos antes de que cuesten</div>
+                    </div>
+                    <div class="cycle-item">
+                        <div class="cycle-number">03</div>
+                        <div class="cycle-title">Cultura de Alto Rendimiento</div>
+                        <div class="cycle-desc">Equipos que producen, no conflictos</div>
+                    </div>
+                    <div class="cycle-item">
+                        <div class="cycle-number">04</div>
+                        <div class="cycle-title">Crecimiento Sin Riesgo</div>
+                        <div class="cycle-desc">Escalás con confianza legal y humana</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROI Section -->
+    <section style="background: linear-gradient(135deg, #1a2332 0%, #2d3e50 100%); padding: 6rem 3rem; position: relative; overflow: hidden;">
+        <div style="position: absolute; top: 0; right: 0; width: 50%; height: 100%; background: radial-gradient(circle at top right, rgba(201, 151, 91, 0.15) 0%, transparent 60%); pointer-events: none;"></div>
+        
+        <div style="max-width: 1400px; margin: 0 auto; position: relative; z-index: 1;">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <div style="color: #c9975b; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 600; margin-bottom: 1rem;">El Retorno Que Nadie Te Muestra</div>
+                <h2 style="font-family: 'Cormorant Garamond', serif; font-size: 3.5rem; font-weight: 300; color: white; margin-bottom: 1.5rem; line-height: 1.2;">
+                    La Inversión Que Se <strong style="font-weight: 700; color: #c9975b;">Paga Sola</strong>
+                </h2>
+                <p style="font-size: 1.3rem; color: rgba(255,255,255,0.9); max-width: 900px; margin: 0 auto; line-height: 1.7;">
+                    Nuestros clientes recuperan la inversión en los primeros 90 días. No porque yo sea barato, sino porque lo que evitamos cuesta 10 veces más que lo que invertís.
+                </p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem;">
+                
+                <div style="background: rgba(255,255,255,0.1); padding: 3rem 2rem; border-radius: 12px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); text-align: center;">
+                    <div style="font-family: 'Cormorant Garamond', serif; font-size: 4rem; color: #c9975b; font-weight: 700; margin-bottom: 1rem;">Decenas de $MILLONES</div>
+                    <div style="color: white; font-size: 1.2rem; font-weight: 600; margin-bottom: 1rem;">Costo Promedio de Un Juicio Laboral</div>
+                    <div style="color: rgba(255,255,255,0.7); line-height: 1.7; font-size: 0.95rem;">
+                        Honorarios legales, indemnizaciones, costas judiciales, tiempo de dirección consumido. <strong style="color: white;">Evitable con gestión preventiva correcta.</strong>
+                    </div>
+                </div>
+                
+                <div style="background: rgba(255,255,255,0.1); padding: 3rem 2rem; border-radius: 12px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); text-align: center;">
+                    <div style="font-family: 'Cormorant Garamond', serif; font-size: 4rem; color: #c9975b; font-weight: 700; margin-bottom: 1rem;">6 meses</div>
+                    <div style="color: white; font-size: 1.2rem; font-weight: 600; margin-bottom: 1rem;">Costo de Reemplazar Un Empleado</div>
+                    <div style="color: rgba(255,255,255,0.7); line-height: 1.7; font-size: 0.95rem;">
+                        Reclutamiento, selección, capacitación, curva de aprendizaje, pérdida de conocimiento. <strong style="color: white;">Reducible 70% con cultura de retención.</strong>
+                    </div>
+                </div>
+                
+                <div style="background: rgba(255,255,255,0.1); padding: 3rem 2rem; border-radius: 12px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); text-align: center;">
+                    <div style="font-family: 'Cormorant Garamond', serif; font-size: 4rem; color: #c9975b; font-weight: 700; margin-bottom: 1rem;">30%</div>
+                    <div style="color: white; font-size: 1.2rem; font-weight: 600; margin-bottom: 1rem;">Productividad Perdida en Conflictos</div>
+                    <div style="color: rgba(255,255,255,0.7); line-height: 1.7; font-size: 0.95rem;">
+                        Distracción, desmotivación, ausentismo, clima tóxico que se expande. <strong style="color: white;">Resoluble en días con mediación profesional + coaching.</strong>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <div style="margin-top: 4rem; padding: 3rem; background: rgba(201, 151, 91, 0.15); border-radius: 12px; border-left: 4px solid #5e060d;">
+                <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; color: white; margin-bottom: 1.5rem; font-weight: 600;">La Ecuación Real de ROI</h3>
+                <div style="display: grid; grid-template-columns: 1fr auto 1fr; gap: 2rem; align-items: center; color: white;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 1.5rem; margin-bottom: 0.5rem; opacity: 0.8;">Inversión Anual Promedio</div>
+                        <div style="font-family: 'Cormorant Garamond', serif; font-size: 3rem; font-weight: 700; color: #c9975b;">$ INVERSIÓN CONTROLADA</div>
+                        <div style="font-size: 0.9rem; opacity: 0.7; margin-top: 0.5rem;">Retainer + Coaching + Capacitación</div>
+                    </div>
+                    <div style="font-size: 3rem; color: #c9975b; font-weight: 300;">VS</div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 1.5rem; margin-bottom: 0.5rem; opacity: 0.8;">Costo de NO Tenerlo</div>
+                        <div style="font-family: 'Cormorant Garamond', serif; font-size: 3rem; font-weight: 700; color: rgba(85, 7, 18, 0.884);">$ INCERTIDUMBRE PERMANENTE</div>
+                        <div style="font-size: 0.9rem; opacity: 0.7; margin-top: 0.5rem;">Juicios + Rotación + Conflictos + Oportunidades Perdidas</div>
+                    </div>
+                </div>
+                <p style="text-align: center; margin-top: 2rem; font-size: 1.2rem; color: rgba(255,255,255,0.9); font-style: italic;">
+                    "No es un gasto. Es la póliza de seguro más rentable que vas a contratar. Porque lo que prevenís no solo te ahorra dinero — <strong style="color: #c9975b;">te permite crecer sin miedo.</strong>"
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Estratificados -->
+    <section id="servicios" class="services">
+        <div class="section-header">
+            <div class="section-tag">Propuesta Única e Integral</div>
+            <h2 class="section-title">Dos Caminos. <strong>Un Solo Objetivo: Maximizar Tu Rentabilidad</strong></h2>
+            <p class="section-description">
+                Esto no existe en ningún otro lugar: Un abogado que también es Coach Ejecutivo, Master en PNL y Especialista en RRHH. No contratás 3 consultores. Contratás un ecosistema completo donde cada pieza multiplica el valor de las demás. El resultado: soluciones que otros ni siquiera ven.
+            </p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-premium">
+                <h3>Arquitectura de Transformación Organizacional</h3>
+                <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 1rem;">
+                    <strong>Para empresas que entienden que cada peso invertido en prevención les ahorra diez en corrección.</strong>
+                </p>
+                <p>
+                    Este programa integral transforma tu empresa en una organización donde lo legal protege (sin asfixiar), las personas prosperan (sin conflictos constantes) y el crecimiento es sostenible (sin miedo paralizante). Es la diferencia entre reaccionar a problemas caros y construir sistemas que los hacen imposibles.
+                </p>
+                
+                <div style="background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 8px; margin: 2rem 0; border-left: 4px solid #c9975b;">
+                    <div style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.8rem; color: #c9975b;">💰 ROI Típico del Primer Año:</div>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="padding: 0.5rem 0; border: none;">✓ 85% reducción en riesgo de juicios laborales</li>
+                        <li style="padding: 0.5rem 0; border: none;">✓ 60% disminución en rotación de personal clave</li>
+                        <li style="padding: 0.5rem 0; border: none;">✓ 40% mejora en clima laboral medible</li>
+                        <li style="padding: 0.5rem 0; border: none;">✓ $7M-$15M ahorrados en conflictos evitados</li>
+                    </ul>
+                </div>
+                
+                <ul class="service-features">
+                    <li>Diagnóstico 360° con ROI cuantificado (sabés exactamente qué estás perdiendo hoy)</li>
+                    <li>Estructura de RRHH profesional sin burocratizar (eficiencia, no papeleo)</li>
+                    <li>Coaching ejecutivo para CEO y mandos medios (líderes que retienen talento, no lo expulsan)</li>
+                    <li>Sistema de comunicación que previene el 80% de conflictos antes de que estallen</li>
+                    <li>Blindaje legal en Laboral, Comercial y Empresarial (dormís tranquilo)</li>
+                    <li>Protocolo de negociación para despidos sin juicios (ahorro de $3M-$12M por caso)</li>
+                    <li>Acceso directo vía WhatsApp/Email + Retainer mensual</li>
+                </ul>
+                
+                <a href="#contacto" class="btn btn-primary">Solicitar Diagnóstico ROI Sin Cargo</a>
+            </div>
+            
+            <div class="service-accessible">
+                <h3>Asesoría Legal & Coaching</h3>
+                <p style="font-size: 1.1rem; margin-bottom: 0.5rem;">
+                    <strong>Para PyMEs que necesitan RESOLVER YA</strong>
+                </p>
+                <p style="margin-bottom: 2rem;">
+                    Tenés un problema específico y necesitás solución profesional sin comprometerte a un retainer mensual. Perfecto. Te resuelvo el tema puntual con la misma calidad, solo que pagas por proyecto, no por mes.
+                </p>
+                
+                <div style="background: #e8f5e9; padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem; border-left: 4px solid #4caf50;">
+                    <div style="color: #2e7d32; font-weight: 600; margin-bottom: 0.8rem;">🎯 Casos Ideales Para Este Servicio:</div>
+                    <ul style="list-style: none; padding: 0; margin: 0; color: #1b5e20;">
+                        <li style="padding: 0.4rem 0; font-size: 0.95rem;">→ Necesitás despedir a alguien sin riesgo de juicio</li>
+                        <li style="padding: 0.4rem 0; font-size: 0.95rem;">→ Tenés un conflicto que está drenando productividad</li>
+                        <li style="padding: 0.4rem 0; font-size: 0.95rem;">→ Querés contratar pero te paraliza el miedo legal</li>
+                        <li style="padding: 0.4rem 0; font-size: 0.95rem;">→ Necesitás capacitar a tu equipo en comunicación/liderazgo</li>
+                        <li style="padding: 0.4rem 0; font-size: 0.95rem;">→ Revisión urgente de contratos o situación legal</li>
+                    </ul>
+                </div>
+                
+                <ul>
+                    <li>Consulta legal: Laboral, Comercial y Empresarial</li>
+                    <li>Protocolo de despido sin juicio (puede ahorrarte $3M-$15M)</li>
+                    <li>Mediación en conflictos (resolvés en días, no meses)</li>
+                    <li>Coaching puntual para líderes (herramientas que usan de por vida)</li>
+                    <li>Capacitación express para equipos</li>
+                    <li>Revisión y blindaje de contratos</li>
+                </ul>
+                
+                <div style="background: var(--color-light); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem;">
+                    <strong style="color: var(--color-secondary); display: block; margin-bottom: 0.5rem; font-size: 1.1rem;">🎁 Primera Consulta con Bonificación</strong>
+                    <span style="font-size: 0.95rem; color: var(--color-text-light);">Hablamos de tu situación. Evaluamos opciones. Decidís si trabajamos juntos. <strong>Sin presión, sin costo, sin compromiso.</strong></span>
+                </div>
+                
+                <a href="https://wa.me/5493425019609?text=Hola%2C%20quiero%20agendar%20mi%20Consulta%20Bonificada" class="btn btn-whatsapp" target="_blank">Agendar Consulta en WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credibilidad -->
+    <section class="credibility" style="background: linear-gradient(rgba(255, 255, 255, 0.80), rgba(255, 255, 255, 0.80)), url('Cafe_oficina.jpg'); background-size: cover; background-position: center;">
+        <div class="section-header">
+            <div class="section-tag">Por Qué Esto Funciona</div>
+            <h2 class="section-title">50+ Empresas No Se <strong>Equivocan</strong></h2>
+            <p class="section-description">
+                En 25 años, ví todo lo que puede salir mal en una organización. Y desarrollé el único sistema que integra lo que otros mantienen separado: rigor legal + comprensión humana + estrategia de negocios. No es teoría. Son décadas de resultados medibles.
+            </p>
+        </div>
+        
+        <div class="cred-grid">
+            <div class="cred-card">
+                <div class="cred-icon">⚖️</div>
+                <h3 class="cred-title">25 Años Sin Perder Un Juicio Prevenible</h3>
+                <p class="cred-desc">
+                    Fundador de Estudio Jurídico Sasia & Asoc. . Especialización en <strong>Derecho Laboral, Comercial y Empresarial</strong>. Muchas empresas que nunca tuvieron que ir a juicio porque prevenimos todo antes. Los conflictos que llegaron a tribunales fueron victorias calculadas, no sorpresas costosas.
+                </p>
+            </div>
+            
+            <div class="cred-card">
+                <div class="cred-icon">🎯</div>
+                <h3 class="cred-title">CEO Que Entiende Tu Realidad</h3>
+                <p class="cred-desc">
+                    Director de GESTION.AR. No soy un abogado que opina de negocios desde afuera. Dirijo mi propia empresa, manejo equipos, enfrento los mismos desafíos que vos. Por eso mis soluciones son pragmáticas, no académicas. Funcionan en el mundo real, no en Power Points.
+                </p>
+            </div>
+            
+            <div class="cred-card">
+                <div class="cred-icon">🚀</div>
+                <h3 class="cred-title">El Coach Que Forma Coaches</h3>
+                <p class="cred-desc">
+                    Instructor en AXON Training. Formador de coaches profesionales. Master Practitioner en PNL. No aplico coaching "básico" — uso herramientas de alto nivel que transforman líderes promedio en líderes excepcionales. El tipo de desarrollo que retiene talento y multiplica resultados.
+                </p>
+            </div>
+        </div>
+        
+        <div class="certifications">
+            <h4>Certificaciones y Formación Continua</h4>
+            <div class="cert-list">
+                <span class="cert-badge">Coach Ontológico Profesional</span>
+                <span class="cert-badge">Coach Laboral Profesional</span>
+                <span class="cert-badge">Coach Ejecutivo</span>
+                <span class="cert-badge">Master Practitioner en PNL</span>
+                <span class="cert-badge">Especialización en RRHH</span>
+                <span class="cert-badge">Especialización Derecho Laboral</span>
+                <span class="cert-badge">Liderazgo para Mandos Medios</span>
+                <span class="cert-badge">Inteligencia Emocional Empresarial</span>
+                <span class="cert-badge">Neuro Oratoria</span>
+                <span class="cert-badge">Gestión del Tiempo</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unique Value Proposition -->
+    <section style="background: white; padding: 6rem 3rem;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: 5rem;">
+                <div style="color: #c9975b; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 600; margin-bottom: 1rem;">La Ventaja Competitiva</div>
+                <h2 style="font-family: 'Cormorant Garamond', serif; font-size: 3.5rem; font-weight: 300; color: #1a2332; margin-bottom: 1.5rem; line-height: 1.2;">
+                    Lo Que Hace <strong style="font-weight: 700;">Único</strong> a Este Sistema
+                </h2>
+                <p style="font-size: 1.2rem; color: #5a6b7d; max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                    No existe otro profesional en Argentina que integre estas tres dimensiones al nivel que yo lo hago. Y esa integración es lo que multiplica los resultados.
+                </p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-bottom: 4rem;">
+                <div style="text-align: center; padding: 3rem 2rem; border-right: 2px solid #f8f6f3;">
+                    <div style="font-size: 3.5rem; margin-bottom: 1.5rem;">⚖️</div>
+                    <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; color: #1a2332; margin-bottom: 1rem; font-weight: 600;">Rigor Legal</h3>
+                    <p style="color: #5a6b7d; line-height: 1.7;">25 años de expertise en Laboral, Comercial y Empresarial. Blindaje que resiste auditorías.</p>
+                </div>
+                <div style="text-align: center; padding: 3rem 2rem; border-right: 2px solid #f8f6f3;">
+                    <div style="font-size: 3.5rem; margin-bottom: 1.5rem;">🧠</div>
+                    <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; color: #1a2332; margin-bottom: 1rem; font-weight: 600;">Comprensión Humana</h3>
+                    <p style="color: #5a6b7d; line-height: 1.7;">Coaching Ejecutivo + PNL + RRHH. Entiendo qué mueve a las personas, no solo qué dice la ley.</p>
+                </div>
+                <div style="text-align: center; padding: 3rem 2rem;">
+                    <div style="font-size: 3.5rem; margin-bottom: 1.5rem;">📈</div>
+                    <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; color: #1a2332; margin-bottom: 1rem; font-weight: 600;">Visión de Negocios</h3>
+                    <p style="color: #5a6b7d; line-height: 1.7;">Soy CEO, no académico. Mis soluciones aumentan rentabilidad, no solo "cumplen normativas".</p>
+                </div>
+            </div>
+            
+            <div style="background: linear-gradient(135deg, #1a2332 0%, #2d3e50 100%); padding: 4rem; border-radius: 12px; position: relative; overflow: hidden;">
+                <div style="position: absolute; top: 0; right: 0; width: 40%; height: 100%; background: radial-gradient(circle at top right, rgba(201, 151, 91, 0.2) 0%, transparent 60%); pointer-events: none;"></div>
+                
+                <div style="position: relative; z-index: 1;">
+                    <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; color: white; margin-bottom: 2rem; font-weight: 600; text-align: center;">El Resultado de Esta Integración</h3>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr auto 1fr; gap: 2rem; align-items: center; margin-bottom: 3rem;">
+                        <div style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.1); border-radius: 8px; backdrop-filter: blur(10px);">
+                            <div style="font-size: 1.1rem; color: rgba(255,255,255,0.8); margin-bottom: 0.8rem;">Otros Consultores</div>
+                            <div style="color: white; line-height: 1.8;">
+                                ❌ Abogado que no entiende de personas<br>
+                                ❌ Coach que no sabe de legal<br>
+                                ❌ RRHH sin visión estratégica<br>
+                                <strong style="color: #c9975b;">= Soluciones parciales y caras</strong>
+                            </div>
+                        </div>
+                        
+                        <div style="font-size: 2.5rem; color: #c9975b;">→</div>
+                        
+                        <div style="text-align: center; padding: 2rem; background: rgba(201, 151, 91, 0.2); border-radius: 8px; backdrop-filter: blur(10px); border: 2px solid #c9975b;">
+                            <div style="font-size: 1.1rem; color: #c9975b; margin-bottom: 0.8rem; font-weight: 600;">Este Sistema Integrado</div>
+                            <div style="color: white; line-height: 1.8;">
+                                ✓ Protección legal + Desarrollo humano<br>
+                                ✓ Prevención + Cultura de alto rendimiento<br>
+                                ✓ Cumplimiento + Maximización de ganancias<br>
+                                <strong style="color: #c9975b;">= ROI 10:1 en el primer año</strong>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="text-align: center; padding: 2rem; background: rgba(201, 151, 91, 0.15); border-radius: 8px; border-left: 4px solid #c9975b;">
+                        <p style="font-size: 1.3rem; color: white; line-height: 1.8; margin: 0;">
+                            "Cuando integrás legal + humano + estrategia, no solo evitás problemas costosos. <strong style="color: #c9975b;">Creás ventaja competitiva sostenible.</strong> Tus competidores siguen apagando incendios mientras vos construís sistemas que los hacen imposibles."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resultados -->
+    <section id="resultados" class="results">
+        <div class="section-header">
+            <div class="section-tag">Resultados Reales, ROI Medible</div>
+            <h2 class="section-title">Transformaciones Que <strong>Se Pagan Solas</strong></h2>
+            <p class="section-description">
+                Estos no son "casos de éxito" inflados. Son transformaciones reales de emprendedores, Pequeñas y Medianas Empresas de Santa Fe/Rosario y alrededores, que invirtieron en prevención y multiplicaron su rentabilidad. Los números son conservadores. Los nombres están protegidos. Los resultados son verificables.
+            </p>
+        </div>
+        
+        <div class="results-grid">
+            <div class="result-card">
+                <div class="result-type">Empresa Industrial · 45 empleados</div>
+                <h3 class="result-title">De 7 en Juicios Anuales a Cero Conflictos Legales</h3>
+                <p class="result-desc">
+                    Empresa sangrando dinero: rotación del 60%, 3 juicios laborales activos (+ de $ 50M en riesgo), relación sindical explosiva. Estaban a punto de cerrar el área problemática. En 18 meses implementamos: estructura de RRHH preventiva, capacitación de mandos medios en comunicación efectiva, protocolos de gestión de conflictos, blindaje legal completo. <strong>Inversión del programa: Menos del 5%. Ahorro en juicios evitados solo el primer año: $38M. ROI: 567%.</strong>
+                </p>
+                <div class="result-impact">
+                    <div class="impact-metric">
+                        <span class="impact-value">$38M</span>
+                        <span class="impact-label">Ahorrados en juicios</span>
+                    </div>
+                    <div class="impact-metric">
+                        <span class="impact-value">15%</span>
+                        <span class="impact-label">Rotación actual</span>
+                    </div>
+                    <div class="impact-metric">
+                        <span class="impact-value">0</span>
+                        <span class="impact-label">Juicios en 2 años</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="result-card">
+                <div class="result-type">Empresa de Servicios · 28 empleados</div>
+                <h3 class="result-title">$12M Ahorrados + 40% de Crecimiento en 18 Meses</h3>
+                <p class="result-desc">
+                    Empresa familiar en guerra interna. Fundadores vs nueva generación. Cero procesos. Todos los buenos empleados renunciaban (costo de rotación: $7.5M al año). La solución no era legal, era humana: coaching ejecutivo intensivo para CEO y herederos, mediación familiar-empresarial, diseño de estructura con roles claros, sistema de RRHH profesional sin destruir cultura. <strong>Resultado: eliminaron $5.6M en costos de rotación, crecieron 40%, profesionalizaron sin perder alma.</strong>
+                </p>
+                <div class="result-impact">
+                    <div class="impact-metric">
+                        <span class="impact-value">$5.6M</span>
+                        <span class="impact-label">Ahorrados en rotación</span>
+                    </div>
+                    <div class="impact-metric">
+                        <span class="impact-value">40%</span>
+                        <span class="impact-label">Crecimiento 18m</span>
+                    </div>
+                    <div class="impact-metric">
+                        <span class="impact-value">90%</span>
+                        <span class="impact-label">Retención talento</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="result-card">
+                <div class="result-type">Comercio · 12 empleados</div>
+                <h3 class="result-title">De Miedo Paralizante a 8 Contrataciones Sin Un Solo Problema</h3>
+                <p class="result-desc">
+                    Dueño traumatizado por juicios previos ($13.5M perdidos). Paralizado. No contrataba aunque necesitaba crecer. Su empresa estaba en plateau por MIEDO, no por mercado. Le enseñamos: protocolo de selección blindado legalmente, proceso de inducción que previene conflictos, sistema de evaluación que documenta todo, capacitación en liderazgo para delegar sin perder control. <strong>Contrató 8 personas en 12 meses. Retuvo al 100%. Duplicó facturación. Cero conflictos legales. El miedo se convirtió en sistema.</strong>
+                </p>
+                <div class="result-impact">
+                    <div class="impact-metric">
+                        <span class="impact-value">8</span>
+                        <span class="impact-label">Contrataciones exitosas</span>
+                    </div>
+                    <div class="impact-metric">
+                        <span class="impact-value">100%</span>
+                        <span class="impact-label">Retención 1er año</span>
+                    </div>
+                    <div class="impact-metric">
+                        <span class="impact-value">2x</span>
+                        <span class="impact-label">Facturación</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="result-card">
+                <div class="result-type">Empresa Tecnológica · 35 empleados</div>
+                <h3 class="result-title">$4M Ahorrados al Retener 10 Desarrolladores Clave</h3>
+                <p class="result-desc">
+                    Startup tech perdiendo talento cada 6 meses. Costo de reemplazar un dev senior: $16.3M (reclutamiento + capacitación + pérdida de conocimiento). Estaban en ciclo vicioso: contrataban, capacitaban, perdían, repetían. El problema no era sueldo, era liderazgo inexistente. CEO técnico brillante, pésimo en gestión de personas. Solución: coaching ejecutivo intensivo (6 meses), formación de mandos medios en feedback efectivo, sistema de desarrollo de carrera, cultura de reconocimiento. <strong>Retuvieron a 10 talentos clave que iban a renunciar = $7.7M ahorrados. Bonus: productividad subió 25%.</strong>
+                </p>
+                <div class="result-impact">
+                    <div class="impact-metric">
+                        <span class="impact-value">$7.7M</span>
+                        <span class="impact-label">Ahorrados en fuga</span>
+                    </div>
+                    <div class="impact-metric">
+                        <span class="impact-value">10</span>
+                        <span class="impact-label">Talentos retenidos</span>
+                    </div>
+                    <div class="impact-metric">
+                        <span class="impact-value">+25%</span>
+                        <span class="impact-label">Productividad</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Logos -->
+    <section class="client-logos">
+        <h3>Empresas que Confían en Nuestra Asesoría</h3>
+        <div class="logos-grid">
+            <div class="logo-item">
+                <img src="Alsafexpng.png" alt="Alsafex - Sistemas de Aluminio">
+            </div>
+            <div class="logo-item">
+                <img src="Global_1_Gris.png" alt="Global Uno Construcciones">
+            </div>
+            <div class="logo-item">
+                <img src="prosaco_Gris.png" alt="Prosaco Construcciones">
+            </div>
+            <div class="logo-item">
+                <img src="BarnabaSRL.png" alt="Barnaba & Cía. S.R.L.">
+            </div>
+            <div class="logo-item">
+                <img src="FrB_Png.png" alt="FrB Software">
+            </div>
+            <div class="logo-item">
+                <img src="INCOSUR.png" alt="Incosur">
+                </div>
+            <div class="logo-item">
+                <img src="Laguna_Paiva.png" alt="Laguna Paiva">
+                </div>
+            <div class="logo-item">
+                <img src="Monte_Vera.png" alt="Monte Vera SRL">
+                </div>
+            <div class="logo-item">
+                <img src="AUTOSERVICIO_D__AMELIO.png" alt="Autoservicio D'Amelio">
+                </div>
+            <div class="logo-item">
+                <img src="TRANSPORTE_DENARIO_S_H_.png" alt="Transporte Denario">
+            </div>
+        </div>
+        <p style="margin-top: 2rem; color: var(--color-text-light); font-size: 0.9rem;">
+            <em>Desde industrias de manufactura hasta servicios profesionales y comercios. Diversidad de rubros, confianza compartida.</em>
+        </p>
+    </section>
+
+    <!-- CTA Final -->
+    <section id="contacto" class="final-cta">
+        <div class="final-cta-content">
+            <h2>Cada mes que esperás, <strong>te cuesta dinero</strong></h2>
+            <p>
+                No es una exageración. Un solo juicio que pudo evitarse: $8M-$16M perdidos. Un empleado clave que renuncia: Tiempo, capacitación y Costo en reemplazo. Un conflicto que drena productividad: 30% de capacidad desperdiciada durante meses. <strong>La pregunta no es si invertir en prevención. La pregunta es: ¿cuánto más podés permitirte perder esperando?</strong>
+            </p>
+            
+            <div style="background: rgba(201, 151, 91, 0.2); padding: 2.5rem; border-radius: 12px; border-left: 4px solid #c9975b; margin: 3rem 0;">
+                <p style="font-size: 1.2rem; margin: 0; line-height: 1.8;">
+                    "He visto empresas postergar esto por años. Siempre por las mismas razones: 'No es el momento', 'Después de cerrar este proyecto', 'Cuando tenga más presupuesto'. <strong style="color: #c9975b;">Esas empresas siguen pagando el precio de la inacción.</strong> Las que actuaron ya recuperaron su inversión multiplicada. ¿De qué lado querés estar?"
+                </p>
+            </div>
+            
+            <div class="cta-options">
+                <div class="cta-option">
+                    <h3>Consulta Estratégica Premium</h3>
+                    <p>Para empresas medianas listas para transformación profunda. Sesión de 90 minutos donde diagnosticamos tu situación, cuantificamos qué estás perdiendo HOY y diseñamos hoja de ruta con ROI proyectado. <strong>Salís sabiendo exactamente cuánto te va a costar seguir como estás vs cuánto ganás transformando.</strong></p>
+                    <a href="mailto:gestionar4.0@gmail.com?subject=Solicitud%20Consulta%20Estratégica%20Premium&body=Hola%20Miguel%2C%0A%0AQuiero%20solicitar%20una%20Consulta%20Estratégica%20Premium.%0A%0ANombre%20de%20la%20empresa%3A%0ACantidad%20de%20empleados%3A%0APrincipal%20desafío%20actual%3A%0A%0AGracias" class="btn btn-primary">Solicitar Diagnóstico ROI</a>
+                </div>
+                
+                <div class="cta-option">
+                    <h3>Primera Consulta Bonificada</h3>
+                    <p>Para PyMEs que necesitan resolver algo específico o simplemente explorar si tiene sentido trabajar juntos. <strong>Sin presión, sin compromiso, sin costo.</strong> Solo 30 minutos donde evaluamos tu situación y te digo honestamente si puedo ayudarte y cómo.</p>
+                    <a href="https://wa.me/5493425019609?text=Hola%2C%20quiero%20agendar%20mi%20consulta%20bonificada.%20Mi%20principal%20desafío%20es:" class="btn btn-whatsapp" target="_blank">Agendar por WhatsApp Ahora</a>
+                </div>
+            </div>
+            
+            <div style="margin-top: 3rem; padding: 2rem; background: rgba(255,255,255,0.1); border-radius: 8px; backdrop-filter: blur(10px);">
+                <p style="font-size: 1.1rem; margin: 0; line-height: 1.8;">
+                    <strong>¿Todavía no estás seguro?</strong> Perfecto. No deberías tomar decisiones importantes sin información completa. Escribime y te envío casos de éxito detallados, testimonios verificables y una auditoría rápida gratuita de qué podría estar costándote dinero en este momento sin que lo sepas.
+                </p>
+            </div>
+            
+            <p style="margin-top: 3rem; font-size: 1rem; color: rgba(255,255,255,0.7);">
+                <strong style="color: var(--color-secondary); font-size: 1.1rem;">Contacto Directo:</strong><br>
+                📧 <a href="mailto:estudiosasia@gmail.com" style="color: rgba(255,255,255,0.9); text-decoration: none;">estudiosasia@gmail.com</a> · <a href="mailto:gestionar4.0@gmail.com" style="color: rgba(255,255,255,0.9); text-decoration: none;">gestionar4.0@gmail.com</a><br>
+                📱 +54 9 342 5019609 (WhatsApp disponible)<br>
+                📍 Santa Fe, Argentina
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Dr. Miguel Angel Sasia</h3>
+                <p>
+                    De la incertidumbre al crecimiento seguro: Derecho, Coaching y Estrategia Humana para empresas que deciden avanzar.
+                </p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Navegación</h4>
+                <ul class="footer-links">
+                    <li><a href="#proposito">Propósito</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#resultados">Resultados</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <ul class="contact-info">
+                    <li>📧 <a href="mailto:estudiosasia@gmail.com" style="color: rgba(255, 255, 255, 0.7); text-decoration: none;">estudiosasia@gmail.com</a></li>
+                    <li>📧 <a href="mailto:gestionar4.0@gmail.com" style="color: rgba(255, 255, 255, 0.7); text-decoration: none;">gestionar4.0@gmail.com</a></li>
+                    <li>📱 +54 9 342 5019609</li>
+                    <li>📍 Luciano Torrent N° 2451, Santa Fe, Argentina</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Miguel Angel Sasia. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Anima
